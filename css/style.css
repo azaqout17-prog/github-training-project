@@ -1,0 +1,139 @@
+/* إعدادات عامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Tajawal', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: #333;
+}
+
+/* تنسيق الـ Navbar */
+.navbar {
+    background-color: #2c3e50;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #3498db;
+}
+
+/* تنسيق الحاوية والبطاقة */
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.profile-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+}
+
+.profile-icon {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.profile-card h1 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+.university {
+    color: #7f8c8d;
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+.info-section {
+    text-align: right;
+    background: #f8f9fa;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+}
+
+.info-section p {
+    margin: 0.5rem 0;
+}
+
+.skills-section h3 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+.skills-section ul {
+    list-style-type: none;
+    text-align: right;
+}
+
+.skills-section li {
+    background: #e8f4f8;
+    color: #2980b9;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    margin: 0.3rem 0;
+    display: inline-block;
+    font-size: 0.9rem;
+}
+
+/* تنسيق الـ Footer */
+.footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: auto;
+}
+
+/* Bonus: Responsive Design للهواتف */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .profile-card {
+        padding: 1.5rem;
+    }
+    
+    .skills-section li {
+        display: block;
+        text-align: center;
+    }
+}
